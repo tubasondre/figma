@@ -1,0 +1,100 @@
+:root {
+    --blue: #35505f;
+    --white: #ffffff;
+    --link: #8fe3ff;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: #111111;
+    background: var(--white);
+}
+
+header {
+    background: var(--blue);
+    color: var(--white);
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    margin-top: 12px;
+}
+
+header a {
+    color: var(--link);
+    padding: 4px 8px;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+.page-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.panel {
+    flex: 1 1 320px;
+    background: var(--blue);
+    color: var(--white);
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.panel h2 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.image-grid {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+}
+
+.image-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.poster-grid {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.poster-grid img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 4px;
+}
+
+a:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+}
